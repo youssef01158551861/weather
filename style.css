@@ -1,0 +1,224 @@
+/* ===== Reset بسيط ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-image: url("https://www.almarrakchi.com/wp-content/uploads/2023/06/201027024114-1024x680.jpg");
+    background-size: 200% 100%;    /* عرض أكبر من الارتفاع للتحريك الأفقي */
+    background-position: 0% 0%;
+    background-repeat: no-repeat;
+    animation: moveRightToLeft 20s linear infinite; /* تطبيق التحريك */
+}
+
+@keyframes moveRightToLeft {
+    0% { background-position: 0% 0%; }
+    100% { background-position: 100% 0%; }
+}
+
+
+section{
+    color: white;
+}
+/* ===== Header ===== */
+header {
+    background: rgba(255, 255, 255, 0.15);
+    
+    padding: 15px 25px;
+    border-radius: 0 0 20px 20px;
+}
+
+/* العنوان */
+#h1 {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: white;
+}
+
+/* اسم المدينة */
+#city {
+    font-size: 1.2rem;
+    font-weight: 500;
+    text-align: center;
+    color: white;
+}
+
+/* ===== Select ===== */
+select.form-control {
+    border-radius: 25px;
+    padding: 8px 15px;
+    border: none;
+    outline: none;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* ===== Logo ===== */
+#image1 {
+    transition: 0.3s ease;
+}
+
+/* xs */
+#image1 {
+    width: 70px;
+}
+
+/* sm */
+@media (min-width: 576px) {
+    #image1 {
+        width: 90px;
+    }
+}
+
+/* md */
+@media (min-width: 768px) {
+    #image1 {
+        width: 110px;
+    }
+}
+
+/* lg */
+@media (min-width: 992px) {
+    #image1 {
+        width: 130px;
+    }
+}
+
+/* xl */
+@media (min-width: 1200px) {
+    #image1 {
+        width: 150px;
+    }
+}
+#one {
+    border-top: 1px solid white;                    
+    border-bottom: 1px solid white;                    
+    border-radius: 15px;                         
+    background-color: rgba(255, 255, 255, 0.2); 
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);      
+    padding: 15px;
+    color: white;                                
+    text-align: left;  
+    margin-bottom:5px;                          
+}
+
+/* الصف الأفقي العلوي */
+#one .top-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between; /* المسافة بين العناصر */
+    margin-bottom: 10px;
+}
+
+/* اسم اليوم */
+#day1-name {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+/* درجة الحرارة الكبيرة */
+#day1-temp {
+    font-size: 2rem;
+    font-weight: bold;
+    margin: 0 15px;
+}
+
+/* أيقونة الطقس */
+#day1-icon {
+    width: 100px;
+}
+
+/* الصف السفلي: Max و Min */
+#one .bottom-row {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+/* درجات الحرارة القصوى والدنيا */
+#day1-max, #day1-min {
+    font-weight: bold;
+}
+
+/* حالة الطقس */
+#day1-condition {
+    font-style: italic;
+}
+
+/* الكروت الصغيرة الأساسية */
+#two,#three,#four,#five {
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 15px;
+    background-color: rgba(255, 255, 255, 0.1);
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    padding: 12px;
+    color: white;
+    text-align: left;
+    transition: all 0.3s ease;
+    width: 100%;
+    margin-bottom: 8px; /* مسافة بسيطة بين الكروت على كل الشاشات */
+}
+
+/* تأثير عند hover */
+#two:hover,#three:hover, #four:hover, #five:hover {
+    box-shadow: 0 6px 15px rgba(0,0,0,0.4);
+    background-color: rgba(255, 255, 255, 0.15);
+    transform: translateY(-3px);
+}
+
+/* الصف العلوي: اسم اليوم + درجة الحرارة + الأيقونة */
+#two .top-row,#three .top-row, #four .top-row, #five .top-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 8px;
+}
+
+/* اسم اليوم */
+#two h4,#three h4, #four h4, #five h4 {
+    font-size: 1.3rem;
+    font-weight: bold;
+}
+
+/* درجة الحرارة */
+#two #day2-temp,#three #day3-temp, #four #day4-temp, #five #day5-temp {
+    font-size: 1.8rem;
+    font-weight: bold;
+    margin: 0 10px;
+}
+
+/* أيقونة الطقس */
+#two #day2-icon,#three #day3-icon, #four #day4-icon, #five #day5-icon {
+    width: 80px;
+}
+
+/* الصف السفلي: Max و Min + حالة الطقس */
+#two .bottom-row,#three .bottom-row, #four .bottom-row, #five .bottom-row {
+    display: flex;
+    flex-direction: column;
+}
+#two #day2-max, #two #day2-min,
+#three #day3-max, #three #day3-min,
+#four #day4-max, #four #day4-min,
+#five #day5-max, #five #day5-min {
+    font-weight: bold;
+}
+
+#two #day2-condition,#three #day3-condition, #four #day4-condition, #five #day5-condition {
+    font-style: italic;
+    margin-top: 4px;
+}
+
+/* Media Query للشاشات المتوسطة والكبيرة */
+@media (min-width: 990px) {
+    #two,#three,#four,#five {
+        margin:5px  30px 4px 43px; /* تباعد أكبر على الشاشات المتوسطة والكبيرة */
+    }
+}
+@media (min-width: 768px) and (max-width: 998px) {
+    #two, #three, #four, #five {
+        margin: 5px 25px 4px 30px;
+    }
+}
+
+

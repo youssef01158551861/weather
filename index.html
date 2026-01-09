@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to Weather App</title>
+
+    <link rel="stylesheet" href="/boot/bootstrap-4.0.0-dist/css/bootstrap.css">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background: linear-gradient(-45deg, #00c6ff, #0072ff, #00c6ff, #0072ff);
+            background-size: 400% 400%;
+            animation: gradientBG 15s ease infinite;
+            color: white;
+            padding: 50px;
+        }
+
+        @keyframes gradientBG {
+            0% {background-position:0% 50%;}
+            50% {background-position:100% 50%;}
+            100% {background-position:0% 50%;}
+        }
+
+        h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+        }
+        p {
+            font-size: 1.2em;
+            margin-bottom: 30px;
+        }
+        .my-btn {
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+        }
+        .my-btn:hover {
+            color: white;
+            background: linear-gradient(to right, #0288d1, #01579B);
+            border-color: #01579B;
+            box-shadow: 0 6px 10px rgba(0,0,0,0.3);
+        }
+
+    </style>
+</head>
+<body>
+    <div class="row justify-content-center">
+     <img src="https://png.pngtree.com/png-vector/20241225/ourmid/pngtree-d-weather-icon-with-sun-cloud-and-raindrops-png-image_14853731.png" 
+     alt="Weather Logo" class="img-fluid" style="max-width: 300px;">
+
+    </div>
+
+    <h1 class="col-12 text-center">
+        Weather App
+    </h1>
+
+    <div class="row justify-content-center">
+        <p class="col-12  align-self-center">Our website provides you with daily weather forecasts,</p>    
+        <p class="col-12  align-self-center">including temperature, weather conditions, and weather icons</p>   
+         <p class="col-12  align-self-center">for cities in Egypt and around the world.</p>   
+
+        <p class="col-12 ">
+            Our goal is to help you plan your day easily!
+        </p>
+    </div>
+
+    <div class="row justify-content-center mt-4">
+        <a class="btn btn-light my-btn" href="main.html">
+            Go to Weather Page 🌤️
+        </a>
+    </div>
+
+
+
+    <script src="/boot/bootstrap-4.0.0-dist/js/jquery-3.7.1.js"></script>
+    <script src="/boot/bootstrap-4.0.0-dist/js/popper.min.js"></script>
+    <script src="/boot/bootstrap-4.0.0-dist/js/bootstrap.js"></script>
+
+</body>
+</html>
