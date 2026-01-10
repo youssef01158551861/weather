@@ -3,7 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" href="https://png.pngtree.com/png-vector/20241225/ourmid/pngtree-d-weather-icon-with-sun-cloud-and-raindrops-png-image_14853731.png">
+    <meta name="description" content="Daily weather forecast for Egypt and worldwide with temperature, weather conditions, and icons.">
+    <meta name="author" content="Youssef Ismail">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="Weather App">
+    <meta property="og:description" content="Check daily weather forecast easily.">
+    <meta property="og:type" content="website">
+
     <title>Weather App</title>
     <link rel="stylesheet" href="/boot/bootstrap-4.0.0-dist/css/bootstrap.css">
     <link rel="stylesheet" href="/style.css">
@@ -17,19 +23,53 @@
             <!-- Select المدينة في المنتصف -->
             <div class="col-md-3 col-6 order-md-3 order-3">
                 <form action="" method="get" target="_self">
-                    <select class="form-control" name="city" id="citySelect" required>
+                    <select class="form-control" id="citySelect" aria-label="Select City" required>
                         <option value="">Select City</option>
+
+                        <!-- القاهرة الكبرى -->
                         <option value="Cairo">Cairo</option>
-                        <option value="Alexandria">Alexandria</option>
                         <option value="Giza">Giza</option>
-                        <option value="Luxor">Luxor</option>
-                        <option value="Aswan">Aswan</option>
-                        <option value="Sharm El Sheikh">Sharm El Sheikh</option>
-                        <option value="Hurghada">Hurghada</option>
+                        <option value="Helwan">Helwan</option>
+                        <option value="6th of October">6th of October</option>
+                        <option value="Shubra El Kheima">Shubra El Kheima</option>
+
+                        <!-- الإسكندرية -->
+                        <option value="Alexandria">Alexandria</option>
+                        <option value="Borg El Arab">Borg El Arab</option>
+
+                        <!-- دلتا -->
                         <option value="Tanta">Tanta</option>
                         <option value="Mansoura">Mansoura</option>
+                        <option value="Mahalla">El Mahalla El Kubra</option>
+                        <option value="Zagazig">Zagazig</option>
+                        <option value="Damanhour">Damanhour</option>
+                        <option value="Kafr El Sheikh">Kafr El Sheikh</option>
+                        <option value="Marsa Matruh">Marsa Matruh</option>
+
+                        <!-- الصعيد -->
+                        <option value="Luxor">Luxor</option>
+                        <option value="Aswan">Aswan</option>
+                        <option value="Sohag">Sohag</option>
+                        <option value="Qena">Qena</option>
+                        <option value="Minya">Minya</option>
+                        <option value="Faiyum">Faiyum</option>
+
+                        <!-- البحر الأحمر -->
+                        <option value="Hurghada">Hurghada</option>
+                        <option value="Sharm El Sheikh">Sharm El Sheikh</option>
+
+                        <!-- الإسماعيلية والسويس -->
                         <option value="Ismailia">Ismailia</option>
+                        <option value="Suez">Suez</option>
+
+                        <!-- شمال سيناء -->
+                        <option value="Arish">Al Arish</option>
+
+                        <!-- جنوب سيناء -->
+                        <option value="Dahab">Dahab</option>
+                        <option value="Nuweiba">Nuweiba</option>
                     </select>
+
                 </form>
             </div>
 
@@ -126,50 +166,50 @@
         </div>
     </section>
 
-<hr>
-<footer class="text-white pt-4 pb-3">
-    <div class="container">
-        <!-- حقوق الملكية -->
-        <div class="row mb-3">
-            <div class="col text-center">
-                <p class="mb-0">© 2026 Weather App. All rights reserved.</p>
+   <hr>
+    <footer class="text-white pt-4 pb-3">
+        <div class="container">
+            <!-- حقوق الملكية -->
+            <div class="row mb-3">
+                <div class="col text-center">
+                    <p class="mb-0">© 2026 Weather App. All rights reserved.</p>
+                </div>
             </div>
-        </div>
 
-        <!-- أيقونات التواصل الاجتماعي -->
-        <div class="row mb-3">
-            <div class="col text-center">
-                <a href="#" class="mx-2">
-                    <img src="https://www.pngall.com/wp-content/uploads/17/Facebook-Logo-Circle-Creation-PNG.png" width="40" alt="Facebook">
-                </a>
-                <a href="#" class="mx-2">
-                    <img src="https://png.pngtree.com/png-clipart/20190516/original/pngtree-twitter-icon-logo-png-image_3560523.png" width="40" alt="Twitter">
-                </a>
-                <a href="#" class="mx-2">
-                    <img src="https://img.freepik.com/free-psd/instagram-application-logo_23-2151544100.jpg?w=740" width="40" alt="Instagram">
-                </a>
+            <!-- أيقونات التواصل الاجتماعي -->
+            <div class="row mb-3">
+                <div class="col text-center">
+                    <a href="#" class="mx-2">
+                        <img src="https://www.pngall.com/wp-content/uploads/17/Facebook-Logo-Circle-Creation-PNG.png" width="40" alt="Facebook">
+                    </a>
+                    <a href="#" class="mx-2">
+                        <img src="https://png.pngtree.com/png-clipart/20190516/original/pngtree-twitter-icon-logo-png-image_3560523.png" width="40" alt="Twitter">
+                    </a>
+                    <a href="#" class="mx-2">
+                        <img src="https://img.freepik.com/free-psd/instagram-application-logo_23-2151544100.jpg?w=740" width="40" alt="Instagram">
+                    </a>
+                </div>
             </div>
-        </div>
 
-        <!-- روابط إضافية -->
-        <div class="row mb-3">
-            <div class="col text-center">
-                <ul class="list-inline mb-0">
-                    <li class="list-inline-item"><a href="about.html" class="text-white text-decoration-none">About</a></li>
-                    <li class="list-inline-item"><a href="contact.html" class="text-white text-decoration-none">Contact</a></li>
-                    <li class="list-inline-item"><a href="privacy.html" class="text-white text-decoration-none">Privacy Policy</a></li>
-                </ul>
+            <!-- روابط إضافية -->
+            <div class="row mb-3">
+                <div class="col text-center">
+                    <ul class="list-inline mb-0">
+                        <li class="list-inline-item"><a href="about.html" class="text-white text-decoration-none">About</a></li>
+                        <li class="list-inline-item"><a href="contact.html" class="text-white text-decoration-none">Contact</a></li>
+                        <li class="list-inline-item"><a href="privacy.html" class="text-white text-decoration-none">Privacy Policy</a></li>
+                    </ul>
+                </div>
             </div>
-        </div>
 
-        <!-- معلومات التواصل -->
-        <div class="row">
-            <div class="col text-center">
-                <p class="mb-0">Email: <a href="mailto:youssef.com" class="text-white text-decoration-none">youssef.com</a> | Phone: +20-123-456-7890</p>
+            <!-- معلومات التواصل -->
+            <div class="row">
+                <div class="col text-center">
+                    <p class="mb-0">Email: <a href="mailto:youssef.frontend2025@gmail.com" class="text-white text-decoration-none">youssef.frontend2025@gmail.com</a> | Phone: +01208145184</p>
+                </div>
             </div>
         </div>
-    </div>
-</footer>
+    </footer>
 
    
     <script src="app.js"></script>
